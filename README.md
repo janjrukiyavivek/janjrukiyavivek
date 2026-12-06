@@ -2,7 +2,7 @@
 
 **Infrastructure Transformation Leader** — Senior Manager, Network Engineering @ Sophos
 
-From hands-on engineer to enterprise infrastructure leader — 16+ years building, securing, and modernizing global technology environments. Today I lead network, data center, and cloud storage & backup engineering at **Sophos**, driving the strategy, governance, and automation behind infrastructure that operates at scale.
+From hands-on engineer to enterprise infrastructure leader — building, securing, and modernizing global technology environments. Today I lead network, data center, and cloud storage & backup engineering at **Sophos**, driving the strategy, governance, and automation behind infrastructure that operates at scale.
 
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
@@ -31,8 +31,8 @@ From hands-on engineer to enterprise infrastructure leader — 16+ years buildin
 - ITIL® v3 Foundation
 
 **Open-Source Projects**
-- [SecureCRT Network Highlights](https://github.com/janjrukiyavivek/securecrt-network-highlights) — keyword highlighting pack for network engineers, covering Cisco IOS/NX-OS/ASA, Arista, Juniper, AWS/Azure, SD-WAN, and more. Built and validated with a Python generator script.
-- [Smart Tab Organizer](https://github.com/janjrukiyavivek/smart-tab-organizer) — Chrome extension that auto-groups tabs by hostname.
+- [SecureCRT Network Highlights](https://github.com/janjrukiyavivek/securecrt-network-highlights) — keyword highlighting pack for network engineers, covering Cisco IOS/NX-OS/ASA, Arista, Juniper, AWS/Azure, SD-WAN, and more. Built and validated with a Python generator script. Docs: [securecrt.bytebox.network](https://securecrt.bytebox.network/)
+- [Smart Tab Organizer](https://github.com/janjrukiyavivek/smart-tab-organizer) — Chrome extension that auto-groups tabs by hostname. Docs: [smarttab.bytebox.network](https://smarttab.bytebox.network/)
 
 **Engineering Philosophy**
 - Technology problems are usually ownership problems.
