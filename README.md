@@ -48,7 +48,7 @@ From hands-on engineer to enterprise infrastructure leader — building, securin
 - Email: vivek@bytebox.network
 - LinkedIn: https://www.linkedin.com/in/vivek-janjrukiya-08061227/
 - Website: https://bytebox.network
-- X - https://x.com/ByteboxNetwork
+- X: https://x.com/ByteboxNetwork
 - Youtube: https://www.youtube.com/@ByteBox.network
 - Instagram: https://www.instagram.com/bytebox.network/
 - Facebook: https://www.facebook.com/bytebox.network/
