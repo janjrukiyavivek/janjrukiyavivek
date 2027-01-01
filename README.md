@@ -28,6 +28,7 @@ From hands-on engineer to enterprise infrastructure leader — building, securin
 ## Core Capabilities
 
 <table>
+<tbody>
 <tr>
 <td width="50%" valign="top">
 <img src="assets/scene-networking.svg" width="100%" alt="Vivek beside a server rack; packets move between a core router, distribution and leaf switches. Cisco, Juniper, Extreme, Infoblox, Riverbed.">
@@ -44,6 +45,8 @@ From hands-on engineer to enterprise infrastructure leader — building, securin
 <b>Infrastructure as Code</b><br>maturing and scaling IaC practices to standardize deployment and reduce operational risk
 </td>
 </tr>
+</tbody>
+<tbody>
 <tr>
 <td width="50%" valign="top">
 <img src="assets/scene-security.svg" width="100%" alt="Vivek holding a security checklist; a firewall passes allowed traffic and stops blocked traffic. Fortinet, Sophos, SonicWall, Check Point.">
@@ -58,21 +61,26 @@ From hands-on engineer to enterprise infrastructure leader — building, securin
 <b>Cloud & Backup Strategy</b><br>driving hybrid cloud storage and resiliency programs
 </td>
 </tr>
+</tbody>
 </table>
 
 ## Certifications
 
 <table>
+<tbody>
 <tr>
 <td align="center" valign="top" width="33%"><img src="assets/cert-ccna.png" width="120" alt="CCNA badge"><br><b>CCNA R&S</b><br><sub>Cisco Certified Network Associate – Routing & Switching</sub></td>
 <td align="center" valign="top" width="33%"><img src="assets/cert-ccnp.png" width="120" alt="CCNP badge"><br><b>CCNP R&S</b><br><sub>Cisco Certified Network Professional – Routing & Switching</sub></td>
 <td align="center" valign="top" width="33%"><img src="assets/cert-ccda.png" width="120" alt="CCDA badge"><br><b>CCDA</b><br><sub>Cisco Certified Design Associate</sub></td>
 </tr>
+</tbody>
+<tbody>
 <tr>
 <td align="center" valign="top" width="33%"><img src="assets/cert-ccdp.png" width="120" alt="CCDP badge"><br><b>CCDP</b><br><sub>Cisco Certified Design Professional</sub></td>
 <td align="center" valign="top" width="33%"><img src="assets/cert-csm.png" width="120" alt="CSM badge"><br><b>CSM®</b><br><sub>Certified ScrumMaster®</sub></td>
 <td align="center" valign="top" width="33%"><img src="assets/cert-itil.png" width="120" alt="ITIL badge"><br><b>ITIL® v3</b><br><sub>ITIL® v3 Foundation</sub></td>
 </tr>
+</tbody>
 </table>
 
 ## Open-Source Projects
@@ -124,16 +132,22 @@ From hands-on engineer to enterprise infrastructure leader — building, securin
 ## Engineering Philosophy
 
 <table>
+<tbody>
 <tr>
 <td width="50%" valign="top"><img src="assets/icon-ownership.svg" width="44" alt=""><br>Technology problems are usually ownership problems.</td>
 <td width="50%" valign="top"><img src="assets/icon-debt.svg" width="44" alt=""><br>Every manual process becomes tomorrow's operational debt.</td>
 </tr>
+</tbody>
+<tbody>
 <tr>
 <td width="50%" valign="top"><img src="assets/icon-governance.svg" width="44" alt=""><br>Governance isn't bureaucracy when it prevents outages.</td>
 <td width="50%" valign="top"><img src="assets/icon-observe.svg" width="44" alt=""><br>Infrastructure should be automated before it's documented, and observable before it's deployed.</td>
 </tr>
+</tbody>
+<tbody>
 <tr>
 <td width="50%" valign="top"><img src="assets/icon-migration.svg" width="44" alt=""><br>Cloud migration without operational transformation is relocation, not modernisation.</td>
 <td width="50%" valign="top"><img src="assets/icon-outcomes.svg" width="44" alt=""><br>Success is measured in business outcomes, not only technical metrics.</td>
 </tr>
+</tbody>
 </table>
