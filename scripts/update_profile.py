@@ -16,6 +16,7 @@ import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 
 USER = "janjrukiyavivek"
 CHANNEL = "UC7sSxMxVD7WHHBeTOlCqdUg"
@@ -34,18 +35,48 @@ def fetch(url, override):
 
 
 # ---------------------------------------------------------------- contributions
+class CalendarParser(HTMLParser):
+    """Collects the day cells and their tooltips from the contribution page."""
+
+    def __init__(self):
+        super().__init__()
+        self.cells = []
+        self.tips = {}
+        self._tip = None
+
+    def handle_starttag(self, tag, attrs):
+        attr = dict(attrs)
+        if tag == "tool-tip":
+            self._tip = attr.get("for")
+        elif tag == "td" and "data-date" in attr and "data-level" in attr:
+            self.cells.append(attr)
+
+    def handle_endtag(self, tag):
+        if tag == "tool-tip":
+            self._tip = None
+
+    def handle_data(self, data):
+        if self._tip:
+            self.tips[self._tip] = self.tips.get(self._tip, "") + data
+
+
+def tip_count(text):
+    """'62 contributions on July 19th.' -> 62, 'No contributions...' -> 0"""
+    first = text.split(" ", 1)[0].replace(",", "")
+    return int(first) if first.isdecimal() else 0
+
+
 def contribution_days():
-    page = fetch(f"https://github.com/users/{USER}/contributions", "CONTRIB_FILE")
-    counts = {}
-    for target, text in re.findall(r'<tool-tip[^>]*\bfor="([^"]+)"[^>]*>([^<]*)', page):
-        number = re.match(r"\s*([\d,]+) contribution", text)
-        counts[target] = int(number.group(1).replace(",", "")) if number else 0
-    days = []
-    for cell in re.findall(r"<td[^>]*ContributionCalendar-day[^>]*>", page):
-        attr = dict(re.findall(r'([\w-]+)="([^"]*)"', cell))
-        if "data-date" in attr:
-            date = dt.date.fromisoformat(attr["data-date"])
-            days.append((date, int(attr["data-level"]), counts.get(attr.get("id"), 0)))
+    page = CalendarParser()
+    page.feed(fetch(f"https://github.com/users/{USER}/contributions", "CONTRIB_FILE"))
+    days = [
+        (
+            dt.date.fromisoformat(cell["data-date"]),
+            int(cell["data-level"]),
+            tip_count(page.tips.get(cell.get("id"), "").strip()),
+        )
+        for cell in page.cells
+    ]
     days.sort()
     if len(days) < 300:
         raise ValueError(f"only {len(days)} days found in the contribution calendar")
@@ -105,14 +136,13 @@ def draw_activity(days):
 # ----------------------------------------------------------------------- videos
 def update_videos():
     feed = fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL}", "FEED_FILE")
-    ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
     full, shorts = [], []
-    for entry in ET.fromstring(feed).findall("a:entry", ns):
-        link = entry.find("a:link", ns).get("href")
+    for entry in ET.fromstring(feed).findall("{*}entry"):
+        link = entry.find("{*}link").get("href")
         item = (
-            entry.findtext("yt:videoId", namespaces=ns),
-            entry.findtext("a:title", namespaces=ns).strip(),
-            dt.date.fromisoformat(entry.findtext("a:published", namespaces=ns)[:10]),
+            entry.findtext("{*}videoId"),
+            entry.findtext("{*}title").strip(),
+            dt.date.fromisoformat(entry.findtext("{*}published")[:10]),
             link,
         )
         (shorts if "/shorts/" in link else full).append(item)
