@@ -77,6 +77,13 @@ From hands-on engineer to enterprise infrastructure leader — building, securin
 <tbody>
 <tr>
 <td align="center" valign="top" width="33%"><img src="assets/cert-ccdp.png" width="120" alt="CCDP badge"><br><b>CCDP</b><br><sub>Cisco Certified Design Professional</sub></td>
+<td align="center" valign="top" width="33%"><img src="assets/cert-jncia.png" width="120" alt="JNCIA-Junos badge"><br><b>JNCIA-Junos</b><br><sub>Juniper Networks Certified Associate, Junos</sub></td>
+<td align="center" valign="top" width="33%"><img src="assets/cert-sophos.png" width="120" alt="Sophos logo"><br><b>Sophos Certified Engineer</b></td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td align="center" valign="top" width="33%"><img src="assets/cert-ccnsp.png" width="120" alt="Cyberoam logo"><br><b>CCNSP</b><br><sub>Cyberoam Certified Network Security Professional</sub></td>
 <td align="center" valign="top" width="33%"><img src="assets/cert-csm.png" width="120" alt="CSM badge"><br><b>CSM®</b><br><sub>Certified ScrumMaster®</sub></td>
 <td align="center" valign="top" width="33%"><img src="assets/cert-itil.png" width="120" alt="ITIL badge"><br><b>ITIL® v3</b><br><sub>ITIL® v3 Foundation</sub></td>
 </tr>
