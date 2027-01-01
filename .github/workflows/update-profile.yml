@@ -1,0 +1,34 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "17 1 * * *" # every day, 06:47 in Ahmedabad
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Refresh activity, videos and uptime
+        run: python3 scripts/update_profile.py
+
+      - name: Commit if anything changed
+        run: |
+          git add README.md assets/activity.svg assets/hero.svg
+          if git diff --cached --quiet; then
+            echo "Nothing new today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile data"
+          git push
